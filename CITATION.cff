@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "DICE: Direct Item Choice Estimation"
+type: software
+repository-code: "https://github.com/acoding-xuan/DICE-Code"
+authors:
+  - family-names: Liu
+    given-names: Daoxuan
+  - family-names: Liao
+    given-names: Jiayi
+  - family-names: Wu
+    given-names: Jiancan
+  - family-names: Zhang
+    given-names: An
+  - family-names: Wang
+    given-names: Xiang
+  - family-names: He
+    given-names: Xiangnan
+preferred-citation:
+  type: article
+  title: "Decision-Native Recommendation with Large Language Models"
+  authors:
+    - family-names: Liu
+      given-names: Daoxuan
+    - family-names: Liao
+      given-names: Jiayi
+    - family-names: Wu
+      given-names: Jiancan
+    - family-names: Zhang
+      given-names: An
+    - family-names: Wang
+      given-names: Xiang
+    - family-names: He
+      given-names: Xiangnan
+  year: 2026
+  journal: arXiv
+  doi: "10.48550/arXiv.2610.34124"
+  url: "https://arxiv.org/abs/2610.34124"

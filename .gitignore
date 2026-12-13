@@ -1,0 +1,37 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.DS_Store
+.idea/
+.vscode/
+
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+
+# Generated artifacts and local working files
+work/
+outputs/
+logs/
+checkpoints/
+models/
+wandb/
+*.log
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tar.gz
+*.zip
+predictions*.jsonl

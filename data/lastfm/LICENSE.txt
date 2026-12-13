@@ -1,0 +1,13 @@
+LastFM-derived data: source usage terms
+
+This directory's LastFM-derived data is excluded from the MIT license that applies to the source code.
+
+The HetRec 2011 Last.fm source makes its data available for non-commercial use. Commercial use requires contacting Last.fm as directed in the source README. This repository does not grant broader rights to the source data or its derived representations.
+
+Source README and usage terms:
+https://files.grouplens.org/datasets/hetrec2011/hetrec2011-lastfm-readme.txt
+
+Dataset page:
+https://grouplens.org/datasets/hetrec-2011/
+
+Data source acknowledgement: Last.fm; Information Retrieval Group, Universidad Autonoma de Madrid; HetRec 2011.
